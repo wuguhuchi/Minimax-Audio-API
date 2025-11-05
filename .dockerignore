@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# 项目特定
+browser_profiles/
+audio_output/
+camoufox_cache/
+voice_uploads/
+operation_log.json
+session_state.json
+voice_management_log.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# 其他
+*.log
+.DS_Store
+

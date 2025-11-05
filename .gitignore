@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Operation logs
+operation_log.json
+
+# Browser profiles (persistent context - automatically saves login state)
+# 持久化上下文会自动保存所有浏览器状态，包括 cookies、localStorage、sessionStorage 等
+browser_profile/
+browser_profiles/
+
+# Account configuration (may contain sensitive information)
+accounts_config.json
+
+# Voice configuration (may contain file paths and account IDs)
+voices_config.json
+
+# Audio output
+audio_output/
+
+# Voice uploads (temporary files)
+voice_uploads/
+
+# Camoufox cache (persistent across container restarts)
+camoufox_cache/
+
+# Environment variables
+.env
