@@ -1,0 +1,26 @@
+{
+  "name": "Minimax-Audio-API",
+  "forwardPorts": [
+    8000,
+    3000,
+    5900,
+    6080
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "Minimax TTS API",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    },
+    "6080": {
+      "label": "noVNC Web Desktop (Login MiniMax)",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    },
+    "3000": {
+      "label": "Admin Web Panel",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    }
+  }
+}
