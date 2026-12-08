@@ -1,0 +1,9 @@
+[
+  {
+    "account_id": "account1",
+    "name": "主账号",
+    "user_data_dir": "browser_profiles/account1",
+    "enabled": true,
+    "priority": 1
+  }
+]
